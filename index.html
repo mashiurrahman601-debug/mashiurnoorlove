@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ভালোবাসার নূর — একটি ভালোবাসার ছোট্ট ঠিকানা।">
+  <title>ভালোবাসার নূর ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 24px; font-family: "Hind Siliguri", sans-serif; color: #fff7fa;
+      background: radial-gradient(circle at 20% 20%, #9e315d 0, transparent 34%),
+                  radial-gradient(circle at 80% 75%, #6f234e 0, transparent 36%),
+                  linear-gradient(135deg, #230d25, #4b173c 55%, #24102d);
+      overflow: hidden;
+    }
+    .glow { position: fixed; inset: 0; pointer-events: none; opacity: .22;
+      background-image: radial-gradient(#fff 1px, transparent 1px);
+      background-size: 34px 34px; }
+    main { position: relative; text-align: center; width: min(720px, 100%);
+      padding: clamp(36px, 8vw, 76px) 24px; border: 1px solid #ffffff35;
+      border-radius: 28px; background: #ffffff0d; backdrop-filter: blur(8px);
+      box-shadow: 0 24px 80px #12061180; }
+    .heart { font-size: 42px; animation: beat 1.5s infinite; }
+    h1 { margin: 14px 0 12px; font-size: clamp(2.5rem, 9vw, 5.2rem);
+      line-height: 1.25; color: #ffd3e2; text-shadow: 0 4px 28px #ff78a966; }
+    p { margin: 0; font-size: clamp(1.05rem, 3vw, 1.35rem); color: #f8dce8; }
+    .small { margin-top: 34px; font-size: .95rem; color: #eab8cd; letter-spacing: .04em; }
+    @keyframes beat { 0%,100% { transform: scale(1); } 15% { transform: scale(1.18); } 30% { transform: scale(1); } 45% { transform: scale(1.12); } }
+    @media (prefers-reduced-motion: reduce) { .heart { animation: none; } }
+  </style>
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+  <main>
+    <div class="heart" aria-hidden="true">❤️</div>
+    <h1>ভালোবাসার নূর</h1>
+    <p>ভালোবাসার এক ছোট্ট ঠিকানা</p>
+    <div class="small">MASHIUR NOOR</div>
+  </main>
+</body>
+</html>
